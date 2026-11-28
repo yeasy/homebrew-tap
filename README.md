@@ -15,7 +15,7 @@ brew tap yeasy/tap
 | Package | Type | Description | Install |
 |---------|------|-------------|---------|
 | [mdpress](https://github.com/yeasy/mdpress) | Cask | Publish Markdown as site, PDF, HTML, ePub | `brew install --cask yeasy/tap/mdpress` |
-| [ask](https://github.com/yeasy/ask) | Formula | Agent Skills Kit — package manager for AI agent skills | `brew install yeasy/tap/ask` |
+| [ask](https://github.com/yeasy/ask) | Cask | Agent Skills Kit — package manager for AI agent skills | `brew install --cask yeasy/tap/ask` |
 | [autoppt](https://github.com/yeasy/autoppt) | Formula | Generate professional presentations using AI | `brew install yeasy/tap/autoppt` |
 
 ### Desktop Apps (macOS)
@@ -30,6 +30,15 @@ brew tap yeasy/tap
 brew update
 brew upgrade <package>           # formulae
 brew upgrade --cask <package>    # casks
+```
+
+## Migrating `ask` from the old formula
+
+`ask` used to be a formula; it is now a cask (the formula stopped at 1.9.9). `brew update` migrates it automatically when possible. Otherwise run:
+
+```bash
+brew uninstall --formula ask
+brew install --cask yeasy/tap/ask
 ```
 
 ## Uninstall
