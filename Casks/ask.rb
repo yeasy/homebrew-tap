@@ -33,5 +33,11 @@ cask "ask" do
 
   binary "ask"
 
+  postflight_steps do
+    on_macos do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/ask"], must_succeed: false
+    end
+  end
+
   zap :not_required
 end

@@ -12,9 +12,15 @@ cask "ask-desktop" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "ask-desktop.app"
 
-  zap trash: [
-    "~/.ask",
-  ]
+  # Not Developer ID-signed yet: clear Homebrew's quarantine flag so macOS
+  # opens the app instead of reporting that it cannot be verified.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/ask-desktop.app"], must_succeed: false
+  end
+
+  zap trash: "~/.ask"
 end
