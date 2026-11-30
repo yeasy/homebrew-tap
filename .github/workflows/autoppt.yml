@@ -1,0 +1,27 @@
+name: Verify AutoPPT formula
+on:
+  pull_request:
+    paths: [Formula/autoppt.rb, .github/workflows/autoppt.yml]
+  schedule:
+    - cron: '23 9 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare formula with the released source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh api repos/yeasy/AutoPPT/releases/latest --jq .tag_name)
+          version=$(sed -n 's/^  version "\(.*\)"/\1/p' Formula/autoppt.rb)
+          test "$tag" = "v$version"
+          url=$(sed -n 's/^  url "\(.*\)"/\1/p' Formula/autoppt.rb)
+          sha=$(sed -n 's/^  sha256 "\(.*\)"/\1/p' Formula/autoppt.rb)
+          curl --fail --location --retry 3 "$url" --output "$RUNNER_TEMP/autoppt.tar.gz"
+          echo "$sha  $RUNNER_TEMP/autoppt.tar.gz" | shasum -a 256 --check

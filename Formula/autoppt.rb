@@ -4,9 +4,9 @@
 class Autoppt < Formula
   desc "Generate Professional Presentations in Seconds using AI"
   homepage "https://github.com/yeasy/autoppt"
-  url "https://github.com/yeasy/autoppt/archive/refs/tags/v0.5.9.tar.gz"
-  version "0.5.9"
-  sha256 "0084e9fdf545bfda8333cf531eecd7a96ffad3724c396beea3b61004c318e516"
+  url "https://github.com/yeasy/autoppt/archive/refs/tags/v0.6.0.tar.gz"
+  version "0.6.0"
+  sha256 "c67e58ebec3ede07de6eef88667c2ed91397c2d1b5141ade47747d68e51b0d25"
   license "Apache-2.0"
 
   depends_on "pipx"
@@ -32,6 +32,6 @@ class Autoppt < Formula
   end
 
   test do
-    assert_match "usage:", shell_output("#{bin}/autoppt --help", 2)
+    assert_match "usage:", shell_output("#{bin}/autoppt --help")
   end
 end
