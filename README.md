@@ -14,7 +14,7 @@ brew tap yeasy/tap
 
 | Package | Type | Description | Install |
 |---------|------|-------------|---------|
-| [mdpress](https://github.com/yeasy/mdpress) | Cask | Publish Markdown as site, PDF, HTML, ePub | `brew install --cask yeasy/tap/mdpress` |
+| [mdpress-cli](https://github.com/yeasy/mdpress) | Cask | Publish Markdown as site, PDF, HTML, ePub | `brew install --cask yeasy/tap/mdpress-cli` |
 | [ask](https://github.com/yeasy/ask) | Cask | Agent Skills Kit — package manager for AI agent skills | `brew install --cask yeasy/tap/ask` |
 | [autoppt](https://github.com/yeasy/autoppt) | Formula | Generate professional presentations using AI | `brew install yeasy/tap/autoppt` |
 
@@ -22,6 +22,7 @@ brew tap yeasy/tap
 
 | Package | Type | Description | Install |
 |---------|------|-------------|---------|
+| [mdpress](https://github.com/yeasy/mdpress) | Formula | Read and publish Markdown books in the native Mac app | `brew install --formula yeasy/tap/mdpress` |
 | [ask-desktop](https://github.com/yeasy/ask) | Cask | ASK Desktop App — visual skill manager | `brew install --cask yeasy/tap/ask-desktop` |
 
 ## Update
