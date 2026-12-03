@@ -2,25 +2,25 @@
 cask "mdpress-cli" do
   binary "mdpress", target: "mdpress-cli"
 
-  version "0.16.7"
+  version "0.16.8"
 
   on_macos do
     on_arm do
-      sha256 "fae30149db7d807271924bf22d8617bbfb5ceeba410fdb49dc106870072b525a"
+      sha256 "6ab4e2cf6dde92ea23eec3a4445332fdee2e47a54d4700d1efd65b0a48290653"
       url "https://github.com/yeasy/mdpress/releases/download/v#{version}/mdpress_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b7b8343ef9416671b85c141f2f01bba3edc7ff242071023247a8413a3c14d831"
+      sha256 "f3689fce04760e941f2a89b15f93c2ec0c448bee1f27e9818ce4d67be2ef3303"
       url "https://github.com/yeasy/mdpress/releases/download/v#{version}/mdpress_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8e1085343063809f4a2b3e4c6d79b824a4867dcf0fae31eafa83342a3664b729"
+      sha256 "372049b0082fa64d5ca8490793334ddebe1eccbfcef79fdbc5e55e470cfea2e4"
       url "https://github.com/yeasy/mdpress/releases/download/v#{version}/mdpress_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5d2b9ff1195cb6cb7ca0be64966ad4f309d74518c36f3fcba3a9fcb2befb1fdb"
+      sha256 "8768d9f420f97e535f82d9af2266f8ffeb6c93558c089788acbbcd32baad0a2a"
       url "https://github.com/yeasy/mdpress/releases/download/v#{version}/mdpress_#{version}_linux_amd64.tar.gz"
     end
   end
