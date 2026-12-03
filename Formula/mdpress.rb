@@ -1,8 +1,8 @@
 class Mdpress < Formula
   desc "Read and publish local Markdown projects in a native Mac app"
   homepage "https://github.com/yeasy/mdPress"
-  url "https://github.com/yeasy/mdPress/releases/download/v0.15.0/mdpress-0.15.0.tar.gz"
-  sha256 "a1ff4a256eda52e2684c2e7062445c64eaf883eecffdce8722acc75c57454fe8"
+  url "https://github.com/yeasy/mdPress/releases/download/v0.16.1/mdpress-0.16.1.tar.gz"
+  sha256 "4cdb285bba8fc7984a712dcc68be9255c4530f8530466e5e5f97c1eb12bdfafb"
   license "MIT"
 
   depends_on "go" => :build
