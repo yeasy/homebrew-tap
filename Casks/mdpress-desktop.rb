@@ -1,6 +1,6 @@
 cask "mdpress-desktop" do
-  version "0.16.6"
-  sha256 "eb634014f1c70872acb03067caa986e72c28c4076012aa3d07c82d5d77175ed5"
+  version "0.16.7"
+  sha256 "92af74dcfef2efb0e2f811de09858aaf14d5a568ecf43095af0348b2348fd499"
 
   url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdpress-#{version}.tar.gz"
   name "mdPress Desktop"
@@ -19,6 +19,6 @@ cask "mdpress-desktop" do
 
   caveats <<~EOS
     Open mdPress from #{appdir}, or run mdpress-desktop.
-    Update the app with: brew upgrade --formula yeasy/tap/mdpress
+    In mdPress, choose Check for Updates to update and restart the app.
   EOS
 end
