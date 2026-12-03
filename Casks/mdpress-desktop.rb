@@ -1,24 +1,20 @@
 cask "mdpress-desktop" do
-  version "0.16.7"
-  sha256 "92af74dcfef2efb0e2f811de09858aaf14d5a568ecf43095af0348b2348fd499"
+  version "0.16.8"
+  sha256 "f7721fab8c294113651eb9264d31decee4833f23bb6264e051afab800583804c"
 
-  url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdpress-#{version}.tar.gz"
+  url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdPress-macOS-#{version}.zip"
   name "mdPress Desktop"
   desc "Read and publish local Markdown projects in a native Mac app"
   homepage "https://github.com/yeasy/mdPress"
 
-  depends_on formula: "yeasy/tap/mdpress"
   depends_on macos: :ventura
 
-  # The formula builds the app locally. Keep the Finder entry pointed at its active keg.
-  postflight_steps do
-    symlink "mdPress.app", "mdPress.app",
-            source_base: :formula_opt_prefix, source_formula: "yeasy/tap/mdpress",
-            target_base: :appdir, remove_on_uninstall: true
-  end
+  app "mdPress.app"
+  binary "mdPress.app/Contents/Resources/mdpress-desktop"
 
   caveats <<~EOS
     Open mdPress from #{appdir}, or run mdpress-desktop.
-    In mdPress, choose Check for Updates to update and restart the app.
+    If macOS blocks the app, verify its source and use Open Anyway in Privacy & Security.
+    https://support.apple.com/102445
   EOS
 end
