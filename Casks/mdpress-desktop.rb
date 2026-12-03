@@ -1,6 +1,6 @@
 cask "mdpress-desktop" do
-  version "0.17.3"
-  sha256 "36b77578109bbab0669dbf54d63b958027c77738f2b0169f19f4dd35b5fe3c89"
+  version "0.17.4"
+  sha256 "4abd21f669e4e5382824fbd2d8fe5bd60ca7adb570725a033d348672a3c4f790"
 
   url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdPress-macOS-#{version}.zip"
   name "mdPress Desktop"
