@@ -22,7 +22,7 @@ brew tap yeasy/tap
 
 | Package | Type | Description | Install |
 |---------|------|-------------|---------|
-| [mdpress](https://github.com/yeasy/mdpress) | Formula | Read and publish Markdown books in the native Mac app | `brew install --formula yeasy/tap/mdpress` |
+| [mdpress-desktop](https://github.com/yeasy/mdpress) | Cask | Read and publish Markdown books in the native Mac app | `brew install --cask yeasy/tap/mdpress-desktop` |
 | [ask-desktop](https://github.com/yeasy/ask) | Cask | ASK Desktop App — visual skill manager | `brew install --cask yeasy/tap/ask-desktop` |
 
 ## Update
