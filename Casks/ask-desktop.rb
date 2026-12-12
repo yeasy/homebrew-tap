@@ -1,6 +1,6 @@
 cask "ask-desktop" do
-  version "1.13.0"
-  sha256 "98e035ccc66354df26f689d6ec2e6055486a216666cc51f275e6f50066463225"
+  version "1.14.0"
+  sha256 "a1f6972f2ec4dd863af5652932b9ef2dc0b9f056e709eb273453c8a152572f4c"
 
   url "https://github.com/yeasy/ask/releases/download/v#{version}/ask-desktop-macos-universal.zip"
   name "ASK Desktop"
