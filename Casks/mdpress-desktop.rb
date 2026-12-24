@@ -1,19 +1,19 @@
 cask "mdpress-desktop" do
-  version "0.37.1"
+  version "0.38.0"
   # The universal ZIP. mdPress 0.30.0 and earlier read this checksum to update
   # themselves, so it stays the first one in this file.
-  sha256 "69979e8e19841db9558c61311b4d3d93be71541953da24f1d0c5df24761c0090"
+  sha256 "2f0f6e862e4e8f67c53df835f90bbe23022d72401b606db4c76642d721b8df09"
 
   url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdPress-macOS-#{version}.zip"
 
   # Homebrew lets these replace the lines above, not the other way round.
   on_arm do
-    sha256 "68e4b7353d7a8b978e04bd7ff4ed2ff43f3d8fd9218718fb1c9fd6eee73ae6ce"
+    sha256 "d016ebca23c66db04c32566e3ee73ab0a5281ea1270991b26229510cb720d6f9"
 
     url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdPress-macOS-#{version}-arm64.zip"
   end
   on_intel do
-    sha256 "15811b194d4e94a95b6519b2fc3a3b1f3ef8837ea5ba3f8ba643dcebdd21104c"
+    sha256 "4752e62cf0c7629bad19fd49f3c556d2b75280d9bfafbe75f28eb068f155a34c"
 
     url "https://github.com/yeasy/mdPress/releases/download/v#{version}/mdPress-macOS-#{version}-x86_64.zip"
   end
